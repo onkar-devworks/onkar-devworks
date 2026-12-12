@@ -1,39 +1,45 @@
-## Hi, I'm Onkar 👋
+## Hi, I'm Onkar Puranik 👋 (@onkar-devworks)
 
-**Site Reliability / DevOps Engineer** focused on building systems that stay up, scale cleanly, and are easy to operate.
+I'm a **Site Reliability / DevOps Engineer** focused on building reliable, automated and scalable cloud infrastructure. I'm also growing my expertise in **MLOps**, bridging the gap between machine learning workflows and production-grade deployment pipelines. I enjoy solving infrastructure problems, automating repetitive processes, and designing systems that scale gracefully under real-world demands.
 
-I care about reliable infrastructure, fast and safe delivery pipelines, and observability that tells you what's wrong before your users do. I like automating the toil away and treating infrastructure as code.
+### 🔭 Interests
 
-### 🔧 What I work on
+- Site Reliability Engineering: SLOs, monitoring, incident response and postmortems
+- DevOps automation and CI/CD
+- Cloud infrastructure across AWS, Azure and GCP
+- MLOps: CI/CD for machine learning, model deployment and monitoring pipelines
+- Scalable distributed systems and infrastructure automation
 
-- **Reliability engineering:** SLOs/SLIs, error budgets, incident response, blameless postmortems, capacity planning
-- **Observability:** metrics, logs and traces; dashboards and alerting that are actionable, not noisy
-- **CI/CD:** automated build, test and release pipelines with safe rollout strategies (blue/green, canary)
-- **Infrastructure as Code:** reproducible, version-controlled, reviewed infrastructure
-- **Containers & orchestration:** Kubernetes workloads, Helm, GitOps-style deployments
-- **Cloud:** designing and running secure, cost-aware cloud infrastructure
+### 🌱 Currently Learning
 
-### 🧰 Tech stack
+- Kubernetes for container orchestration
+- Terraform for Infrastructure as Code
+- CI/CD pipeline design and implementation
+- Advanced cloud-native architecture patterns
+
+### 🤝 Collaboration
+
+I'm open to collaborating on:
+
+- DevOps automation projects and tooling
+- Reliability and observability improvements
+- Cloud migration initiatives
+- MLOps pipeline design and implementation
+- Scalable, distributed system architecture
+
+### 🧰 Tech Stack
 
 | Area | Tools |
 |------|-------|
-| Cloud | AWS · Azure · GCP |
-| Containers & orchestration | Docker · Kubernetes · Helm |
-| IaC & config management | Terraform · Ansible |
-| CI/CD & GitOps | GitHub Actions · Jenkins · GitLab CI · Argo CD |
-| Observability | Prometheus · Grafana · ELK / OpenSearch · Loki · OpenTelemetry |
-| Scripting & languages | Bash · Python · Go · YAML |
-| OS & networking | Linux · Nginx · DNS · TCP/IP |
+| Cloud platforms | AWS · Azure · GCP |
+| Containers & orchestration | Docker · Kubernetes |
+| Infrastructure as Code | Terraform |
+| CI/CD | GitHub Actions · Jenkins |
+| Monitoring & observability | Prometheus · Grafana |
+| MLOps | MLflow · Kubeflow |
+| Scripting & languages | Python · Bash |
+| Version control | Git · GitHub |
 
-<!-- Edit the table above to match the tools you actually use. -->
+### 📫 Contact
 
-### 📌 Currently
-
-- 🔭 Working on: _<add your current project or role>_
-- 🌱 Learning: _<e.g. advanced Kubernetes operators, eBPF, platform engineering>_
-- 🏅 Certifications: _<add any, e.g. CKA, AWS Solutions Architect>_
-
-### 📫 Connect
-
-- LinkedIn: _<add your LinkedIn URL>_
-- Email: _<add a contact email if you want one public>_
+- GitHub: [@onkar-devworks](https://github.com/onkar-devworks)
