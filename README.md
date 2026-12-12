@@ -16,6 +16,13 @@ I'm a **Site Reliability / DevOps Engineer** focused on building reliable, autom
 
 I'm also growing my expertise in **MLOps**, bridging the gap between machine learning workflows and production-grade deployment pipelines. I enjoy solving infrastructure problems, automating away toil, and designing systems that scale gracefully under real-world demand.
 
+### 📌 Featured projects
+
+| Project | What it shows |
+|---|---|
+| **[sre-slo-platform](https://github.com/onkar-devworks/sre-slo-platform)** | SLO-driven platform for a Go microservice: multi-window, multi-burn-rate alerts with `promtool` unit tests, Grafana SLO dashboard, Alertmanager routing, fault injection, hardened Helm chart (HPA, PDB, NetworkPolicy), Terraform for GKE Autopilot with keyless GitHub Actions auth (Workload Identity Federation), and a full CI pipeline. |
+| **[canary-guard](https://github.com/onkar-devworks/canary-guard)** | Automated canary analysis for progressive delivery: compares canary vs baseline metrics from Prometheus with a Mann-Whitney U test and SLO-style guardrails, then returns promote / rollback as an exit code. Ships as a CLI, a container, a reusable GitHub Action and a Kubernetes Job. |
+
 ### 🔭 Interests
 
 - **Site Reliability Engineering:** SLOs/SLIs, error budgets, incident response and blameless postmortems
