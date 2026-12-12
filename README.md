@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Onkar Puranik 👋</h1>
 <h3 align="center">Site Reliability / DevOps Engineer · Multi-Cloud · Automation · MLOps</h3>
-<p align="center"><b>13 industry certifications</b> across Google Cloud, Microsoft Azure, Oracle and GitHub</p>
+<p align="center"><b>11 industry certifications</b> across Google Cloud, Microsoft Azure, Oracle and GitHub</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/onkar-puranik-6372ab1a2/"><img src="https://img.shields.io/badge/LinkedIn-Onkar%20Puranik-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -102,8 +102,6 @@ I'm also growing my expertise in **MLOps**, bridging the gap between machine lea
 | Generative AI Leader | Google Cloud | Oct 2025 |
 | Oracle Cloud Infrastructure 2025 AI Foundations Associate | Oracle | Feb 2026 |
 | Associate Data Practitioner | Google Cloud | Sep 2025 |
-| Microsoft Certified: Fabric Analytics Engineer Associate | Microsoft | Dec 2025 |
-| Microsoft Certified: Power BI Data Analyst Associate | Microsoft | Dec 2025 |
 | GitHub Copilot | GitHub | Oct 2025 |
 
 **🎓 Programs**
