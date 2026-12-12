@@ -1,5 +1,6 @@
 <h1 align="center">Hi, I'm Onkar Puranik 👋</h1>
-<h3 align="center">Site Reliability / DevOps Engineer · Cloud · Automation · MLOps</h3>
+<h3 align="center">Site Reliability / DevOps Engineer · Multi-Cloud · Automation · MLOps</h3>
+<p align="center"><b>13 industry certifications</b> across Google Cloud, Microsoft Azure, Oracle and GitHub</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/onkar-puranik-6372ab1a2/"><img src="https://img.shields.io/badge/LinkedIn-Onkar%20Puranik-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -23,6 +24,16 @@ I'm also growing my expertise in **MLOps**, bridging the gap between machine lea
 - **Observability:** metrics, logs and alerting that is actionable, not noisy
 - **MLOps:** CI/CD for machine learning, model deployment and monitoring pipelines
 - **Scalable systems:** distributed architecture and infrastructure automation
+
+### 🛠️ Core skills
+
+| Area | What I do |
+|---|---|
+| **Reliability & operations** | SLOs/SLIs, error budgets, incident response, postmortems, monitoring and alerting |
+| **DevOps & delivery** | Source control strategy, CI/CD pipelines, release management, process and communication design |
+| **Cloud engineering** | Azure compute and storage solutions, GCP and AWS infrastructure, data platform resources |
+| **Security** | Cloud security, security operations, secure environment design |
+| **Data & MLOps** | Data preparation and modeling, ML experimentation, model deployment and monitoring |
 
 ### 🌱 Currently learning
 
@@ -64,6 +75,45 @@ I'm also growing my expertise in **MLOps**, bridging the gap between machine lea
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
+### 🏅 Certifications
+
+<p>
+<img src="https://img.shields.io/badge/Google%20Cloud-Professional%20Cloud%20DevOps%20Engineer-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Professional Cloud DevOps Engineer">
+<img src="https://img.shields.io/badge/Microsoft-DevOps%20Engineer%20Expert-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Microsoft DevOps Engineer Expert">
+<img src="https://img.shields.io/badge/Google%20Cloud-Professional%20Security%20Operations%20Engineer-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Professional Security Operations Engineer">
+</p>
+
+**☁️ Cloud, DevOps & Security**
+
+| Certification | Issuer | Issued |
+|---|---|---|
+| Professional Cloud DevOps Engineer | Google Cloud | Nov 2025 |
+| Microsoft Certified: DevOps Engineer Expert | Microsoft | Jan 2026 |
+| Professional Security Operations Engineer | Google Cloud | Apr 2026 |
+| Microsoft Certified: Azure Developer Associate | Microsoft | Jan 2026 |
+| Microsoft Certified: Azure Database Administrator Associate | Microsoft | Feb 2026 |
+| Cloud Digital Leader | Google Cloud | Sep 2025 |
+
+**🤖 AI, ML & Data**
+
+| Certification | Issuer | Issued |
+|---|---|---|
+| Microsoft Certified: Azure Data Scientist Associate | Microsoft | Jan 2026 |
+| Generative AI Leader | Google Cloud | Oct 2025 |
+| Oracle Cloud Infrastructure 2025 AI Foundations Associate | Oracle | Feb 2026 |
+| Associate Data Practitioner | Google Cloud | Sep 2025 |
+| Microsoft Certified: Fabric Analytics Engineer Associate | Microsoft | Dec 2025 |
+| Microsoft Certified: Power BI Data Analyst Associate | Microsoft | Dec 2025 |
+| GitHub Copilot | GitHub | Oct 2025 |
+
+**🎓 Programs**
+
+| Program | Issuer | Completed |
+|---|---|---|
+| McKinsey.org Forward Program | McKinsey.org | Dec 2026 |
+
+<sub>All credentials are verifiable on my <a href="https://www.linkedin.com/in/onkar-puranik-6372ab1a2/">LinkedIn</a>.</sub>
+
 ### 🤝 Open to collaborating on
 
 - DevOps automation projects and tooling
@@ -71,6 +121,17 @@ I'm also growing my expertise in **MLOps**, bridging the gap between machine lea
 - Cloud migration initiatives
 - MLOps pipeline design and implementation
 - Scalable, distributed system architecture
+
+### 🌍 Beyond code
+
+| Role | Organisation | Period |
+|---|---|---|
+| Mechanical Scrutineer | Formula Student Netherlands | Jul 2025 |
+| Document Reviewer | Formula Student Portugal | May 2025 – Jul 2025 |
+| Technical Inspector | Formula Bharat | Jul 2024 – Jul 2025 |
+| Trek Captain | Trek Panda | May 2024 – Present |
+
+As a volunteer scrutineer and reviewer at international Formula Student events, I inspect student-built race cars and review engineering submissions against strict technical and safety regulations. That work is close to SRE at heart: rigorous checks, clear standards, and calm teamwork under pressure.
 
 ### 📫 Let's connect
 
