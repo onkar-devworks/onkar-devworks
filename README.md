@@ -85,30 +85,24 @@ I'm also growing my expertise in **MLOps**, bridging the gap between machine lea
 
 **☁️ Cloud, DevOps & Security**
 
-| Certification | Issuer | Issued |
-|---|---|---|
-| Professional Cloud DevOps Engineer | Google Cloud | Nov 2025 |
-| Microsoft Certified: DevOps Engineer Expert | Microsoft | Jan 2026 |
-| Professional Security Operations Engineer | Google Cloud | Apr 2026 |
-| Microsoft Certified: Azure Developer Associate | Microsoft | Jan 2026 |
-| Microsoft Certified: Azure Database Administrator Associate | Microsoft | Feb 2026 |
-| Cloud Digital Leader | Google Cloud | Sep 2025 |
+- Google Cloud Professional Cloud DevOps Engineer
+- Microsoft Certified: DevOps Engineer Expert
+- Google Cloud Professional Security Operations Engineer
+- Microsoft Certified: Azure Developer Associate
+- Microsoft Certified: Azure Database Administrator Associate
+- Google Cloud Cloud Digital Leader
 
 **🤖 AI, ML & Data**
 
-| Certification | Issuer | Issued |
-|---|---|---|
-| Microsoft Certified: Azure Data Scientist Associate | Microsoft | Jan 2026 |
-| Generative AI Leader | Google Cloud | Oct 2025 |
-| Oracle Cloud Infrastructure 2025 AI Foundations Associate | Oracle | Feb 2026 |
-| Associate Data Practitioner | Google Cloud | Sep 2025 |
-| GitHub Copilot | GitHub | Oct 2025 |
+- Microsoft Certified: Azure Data Scientist Associate
+- Google Cloud Generative AI Leader
+- Oracle Cloud Infrastructure 2025 AI Foundations Associate
+- Google Cloud Associate Data Practitioner
+- GitHub GitHub Copilot
 
 **🎓 Programs**
 
-| Program | Issuer | Completed |
-|---|---|---|
-| McKinsey.org Forward Program | McKinsey.org | Dec 2026 |
+- McKinsey.org Forward Program
 
 <sub>All credentials are verifiable on my <a href="https://www.linkedin.com/in/onkar-puranik-6372ab1a2/">LinkedIn</a>.</sub>
 
