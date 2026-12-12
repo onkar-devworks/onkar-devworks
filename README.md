@@ -90,7 +90,7 @@ I'm also growing my expertise in **MLOps**, bridging the gap between machine lea
 - Google Cloud Professional Security Operations Engineer
 - Microsoft Certified: Azure Developer Associate
 - Microsoft Certified: Azure Database Administrator Associate
-- Google Cloud Cloud Digital Leader
+- Google Cloud Digital Leader
 
 **🤖 AI, ML & Data**
 
@@ -98,7 +98,7 @@ I'm also growing my expertise in **MLOps**, bridging the gap between machine lea
 - Google Cloud Generative AI Leader
 - Oracle Cloud Infrastructure 2025 AI Foundations Associate
 - Google Cloud Associate Data Practitioner
-- GitHub GitHub Copilot
+- GitHub Copilot
 
 **🎓 Programs**
 
