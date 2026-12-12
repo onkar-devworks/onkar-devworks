@@ -1,25 +1,70 @@
-## Hi, I'm Onkar Puranik 👋 (@onkar-devworks)
+<h1 align="center">Hi, I'm Onkar Puranik 👋</h1>
+<h3 align="center">Site Reliability / DevOps Engineer · Cloud · Automation · MLOps</h3>
 
-I'm a **Site Reliability / DevOps Engineer** focused on building reliable, automated and scalable cloud infrastructure. I'm also growing my expertise in **MLOps**, bridging the gap between machine learning workflows and production-grade deployment pipelines. I enjoy solving infrastructure problems, automating repetitive processes, and designing systems that scale gracefully under real-world demands.
+<p align="center">
+  <a href="https://www.linkedin.com/in/onkar-puranik-6372ab1a2/"><img src="https://img.shields.io/badge/LinkedIn-Onkar%20Puranik-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:puranikonkar919@gmail.com"><img src="https://img.shields.io/badge/Email-puranikonkar919%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://komarev.com/ghpvc/?username=onkar-devworks&style=for-the-badge&color=blue" alt="Profile views">
+</p>
+
+---
+
+### 🚀 About me
+
+I'm a **Site Reliability / DevOps Engineer** focused on building reliable, automated and scalable cloud infrastructure. I care about systems that stay up, deployments that are boring, and dashboards that tell you what's wrong before your users do.
+
+I'm also growing my expertise in **MLOps**, bridging the gap between machine learning workflows and production-grade deployment pipelines. I enjoy solving infrastructure problems, automating away toil, and designing systems that scale gracefully under real-world demand.
 
 ### 🔭 Interests
 
-- Site Reliability Engineering: SLOs, monitoring, incident response and postmortems
-- DevOps automation and CI/CD
-- Cloud infrastructure across AWS, Azure and GCP
-- MLOps: CI/CD for machine learning, model deployment and monitoring pipelines
-- Scalable distributed systems and infrastructure automation
+- **Site Reliability Engineering:** SLOs/SLIs, error budgets, incident response and blameless postmortems
+- **DevOps & CI/CD:** fast, safe, fully automated build and release pipelines
+- **Cloud infrastructure:** designing and running workloads on AWS, Azure and GCP
+- **Observability:** metrics, logs and alerting that is actionable, not noisy
+- **MLOps:** CI/CD for machine learning, model deployment and monitoring pipelines
+- **Scalable systems:** distributed architecture and infrastructure automation
 
-### 🌱 Currently Learning
+### 🌱 Currently learning
 
 - Kubernetes for container orchestration
 - Terraform for Infrastructure as Code
 - CI/CD pipeline design and implementation
 - Advanced cloud-native architecture patterns
 
-### 🤝 Collaboration
+### 🧰 Tech stack
 
-I'm open to collaborating on:
+**Cloud**  
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+
+**Containers & orchestration**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+
+**Infrastructure as Code**  
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+
+**CI/CD**  
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+
+**Monitoring & observability**  
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+
+**MLOps**  
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![Kubeflow](https://img.shields.io/badge/Kubeflow-326CE5?style=flat-square&logo=kubeflow&logoColor=white)
+
+**Scripting & tools**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+### 🤝 Open to collaborating on
 
 - DevOps automation projects and tooling
 - Reliability and observability improvements
@@ -27,19 +72,10 @@ I'm open to collaborating on:
 - MLOps pipeline design and implementation
 - Scalable, distributed system architecture
 
-### 🧰 Tech Stack
+### 📫 Let's connect
 
-| Area | Tools |
-|------|-------|
-| Cloud platforms | AWS · Azure · GCP |
-| Containers & orchestration | Docker · Kubernetes |
-| Infrastructure as Code | Terraform |
-| CI/CD | GitHub Actions · Jenkins |
-| Monitoring & observability | Prometheus · Grafana |
-| MLOps | MLflow · Kubeflow |
-| Scripting & languages | Python · Bash |
-| Version control | Git · GitHub |
+- 💼 LinkedIn: [linkedin.com/in/onkar-puranik-6372ab1a2](https://www.linkedin.com/in/onkar-puranik-6372ab1a2/)
+- 📧 Email: [puranikonkar919@gmail.com](mailto:puranikonkar919@gmail.com)
+- 🐙 GitHub: [@onkar-devworks](https://github.com/onkar-devworks)
 
-### 📫 Contact
-
-- GitHub: [@onkar-devworks](https://github.com/onkar-devworks)
+<p align="center"><i>"Hope is not a strategy." — automate it, monitor it, make it reliable.</i></p>
